@@ -1,0 +1,17 @@
+# IntelliJ
+.idea/
+
+# Java
+**/target/
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Node
+**/node_modules/
+
+# React
+**/dist/
